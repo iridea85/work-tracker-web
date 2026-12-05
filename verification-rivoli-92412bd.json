@@ -1,0 +1,120 @@
+{
+  "timestamp": "2026-12-05T15:42:05.961062+00:00",
+  "commit": "a0657d6b14612e52d2ceb0ee92845de16310402c",
+  "url": "https://iridea85.github.io/work-tracker-web/",
+  "checks": [
+    {
+      "path": "index.html",
+      "expected_sha256": "e411ad55de06cf0a10bf4a5b94dafa1f48c7784992e83e502eddf5e0af939841",
+      "status": 200,
+      "size": 3199,
+      "sha256": "e411ad55de06cf0a10bf4a5b94dafa1f48c7784992e83e502eddf5e0af939841",
+      "result": "PASS"
+    },
+    {
+      "path": "main.dart.js",
+      "expected_sha256": "937341608e5c8c57ecf06eeeb23770a0ce2afeacb465a213a026b58e64202baa",
+      "status": 200,
+      "size": 4119892,
+      "sha256": "937341608e5c8c57ecf06eeeb23770a0ce2afeacb465a213a026b58e64202baa",
+      "result": "PASS"
+    },
+    {
+      "path": "flutter_bootstrap.js",
+      "expected_sha256": "659dec62be62e7fc80d7d2b541b567ed930ed411679c9cdf09beff57f3b59c72",
+      "status": 200,
+      "size": 13961,
+      "sha256": "659dec62be62e7fc80d7d2b541b567ed930ed411679c9cdf09beff57f3b59c72",
+      "result": "PASS"
+    },
+    {
+      "path": "flutter.js",
+      "expected_sha256": "d2e7708f08b4a5b2a1bcd9671d2ff96f07daa0fd58e847d073d4e4ebff96f98f",
+      "status": 200,
+      "size": 13169,
+      "sha256": "d2e7708f08b4a5b2a1bcd9671d2ff96f07daa0fd58e847d073d4e4ebff96f98f",
+      "result": "PASS"
+    },
+    {
+      "path": "work_tracker_sw.js",
+      "expected_sha256": "7cd8f72d17e14846dc58f5a51c9ccd4a0d894f04dd1131a724242f222cdf0779",
+      "status": 200,
+      "size": 2299,
+      "sha256": "7cd8f72d17e14846dc58f5a51c9ccd4a0d894f04dd1131a724242f222cdf0779",
+      "result": "PASS"
+    },
+    {
+      "path": "flutter_service_worker.js",
+      "expected_sha256": "a131df5ca46154cc4eb79044f7f5a14029c2f8bfccf8cef34e3ec3b5a9f5a88c",
+      "status": 200,
+      "size": 784,
+      "sha256": "a131df5ca46154cc4eb79044f7f5a14029c2f8bfccf8cef34e3ec3b5a9f5a88c",
+      "result": "PASS"
+    },
+    {
+      "path": "manifest.json",
+      "expected_sha256": "e453e50d33ed32387009b6565a8d8a8faa28be0bc3306a57419cf004ea4364bc",
+      "status": 200,
+      "size": 922,
+      "sha256": "e453e50d33ed32387009b6565a8d8a8faa28be0bc3306a57419cf004ea4364bc",
+      "result": "PASS"
+    },
+    {
+      "path": "canvaskit/canvaskit.js",
+      "expected_sha256": "4719b51c8e2a4e2371c3b35286db039efdf76dcf7459fb810bf5fccaa22ee36c",
+      "status": 200,
+      "size": 87031,
+      "sha256": "4719b51c8e2a4e2371c3b35286db039efdf76dcf7459fb810bf5fccaa22ee36c",
+      "result": "PASS"
+    },
+    {
+      "path": "canvaskit/canvaskit.wasm",
+      "expected_sha256": "f3c2ff164f324217ebe1d84900110e425c0195fc63f34e8b58de842a047e0c1c",
+      "status": 200,
+      "size": 7315452,
+      "sha256": "f3c2ff164f324217ebe1d84900110e425c0195fc63f34e8b58de842a047e0c1c",
+      "result": "PASS"
+    },
+    {
+      "path": "canvaskit/chromium/canvaskit.wasm",
+      "expected_sha256": "e269e717aad848981ed07db8573b4f7923ccd557d2e696f2944f541f4ff3df9f",
+      "status": 200,
+      "size": 5463539,
+      "sha256": "e269e717aad848981ed07db8573b4f7923ccd557d2e696f2944f541f4ff3df9f",
+      "result": "PASS"
+    },
+    {
+      "path": "assets/fonts/MaterialIcons-Regular.otf",
+      "expected_sha256": "c4245527112eeda4bd2e98f59e5ee2e2b4f6f31ca16a82a43cb4f17a128b6f0d",
+      "status": 200,
+      "size": 11676,
+      "sha256": "c4245527112eeda4bd2e98f59e5ee2e2b4f6f31ca16a82a43cb4f17a128b6f0d",
+      "result": "PASS"
+    },
+    {
+      "path": "assets/AssetManifest.bin",
+      "expected_sha256": "f566cc6fccc657365c0197accf3a7d6f80f85209ff666ff774f4dcbc524aa842",
+      "status": 200,
+      "size": 2,
+      "sha256": "f566cc6fccc657365c0197accf3a7d6f80f85209ff666ff774f4dcbc524aa842",
+      "result": "PASS"
+    },
+    {
+      "path": "deployment-rivoli-92412bd.json",
+      "expected_sha256": "70b0659e4e2402670561893d0f73b1da01ec069e496f0cf744256c54b379a0b3",
+      "status": 200,
+      "size": 800,
+      "sha256": "70b0659e4e2402670561893d0f73b1da01ec069e496f0cf744256c54b379a0b3",
+      "result": "PASS"
+    }
+  ],
+  "all_pass": true,
+  "github_pages": {
+    "id": 47537612295,
+    "status": "completed",
+    "conclusion": "success",
+    "url": "https://github.com/iridea85/work-tracker-web/actions/runs/47537612295"
+  },
+  "rollback_commit": "276cb04742fe7dea309ab56f54afa9d3a3997df8",
+  "distribution_cache_test": "PASS: 21 assets force cache reload; unrelated caches and IndexedDB untouched"
+}
