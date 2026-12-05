@@ -1,5 +1,5 @@
 const CACHE_PREFIX = 'work-tracker-pwa-';
-const CACHE_NAME = `${CACHE_PREFIX}20261118-home-visibilita-b95d1862cbd7`;
+const CACHE_NAME = `${CACHE_PREFIX}20261205-holidays-60b8bcc-8437b7a1d837`;
 const APP_SHELL = [
   './',
   './index.html',
@@ -80,3 +80,4 @@ self.addEventListener('fetch', (event) => {
     })
   );
 });
+
