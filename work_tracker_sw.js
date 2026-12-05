@@ -1,5 +1,5 @@
 const CACHE_PREFIX = 'work-tracker-pwa-';
-const CACHE_NAME = `${CACHE_PREFIX}20261205-holidays-60b8bcc-8437b7a1d837`;
+const CACHE_NAME = `${CACHE_PREFIX}20261205-holidays-60b8bcc-8437b7a1d837-r2`;
 const APP_SHELL = [
   './',
   './index.html',
@@ -28,7 +28,7 @@ self.addEventListener('install', (event) => {
   event.waitUntil(
     caches.open(CACHE_NAME).then((cache) =>
       Promise.all(
-        APP_SHELL.map((url) => cache.add(url).catch(() => null))
+        APP_SHELL.map((url) => cache.add(new Request(url, {cache: 'reload'})).catch(() => null))
       )
     )
   );
