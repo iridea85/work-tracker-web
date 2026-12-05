@@ -1,5 +1,5 @@
 const CACHE_PREFIX = 'work-tracker-pwa-';
-const CACHE_NAME = `${CACHE_PREFIX}20261205-holidays-60b8bcc-8437b7a1d837-r2`;
+const CACHE_NAME = `${CACHE_PREFIX}20261205-rivoli-92412bd-937341608e5c`;
 const APP_SHELL = [
   './',
   './index.html',

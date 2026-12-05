@@ -1,0 +1,17 @@
+{
+  "source_repository": "iridea85/work-tracker",
+  "source_commit": "92412bd1cdb13a4cfd2366d1e6d6c96cd0293b63",
+  "rollback_commit": "276cb04742fe7dea309ab56f54afa9d3a3997df8",
+  "rollback_branch": "rollback/before-rivoli-patrona-20261205",
+  "main_dart_js_sha256": "937341608e5c8c57ecf06eeeb23770a0ce2afeacb465a213a026b58e64202baa",
+  "main_dart_js_git_blob": "24c32bf865a0e98d1bd640954373b9c0eefd1093",
+  "source_files_verified": 35,
+  "patron_tests": "21 PASS; reused previous results including Gregorian 400-year cycle",
+  "build": "recovered successful build from 2026-12-05 15:29 UTC; not rebuilt",
+  "deployment_changes": [
+    "main.dart.js",
+    "work_tracker_sw.js cache identifier only"
+  ],
+  "data_authentication_chatgpt": "No direct writes or configuration changes",
+  "cost_eur": 0
+}
