@@ -1,16 +1,24 @@
-const CACHE_PREFIX = 'work-tracker-pwa-';
-const CACHE_NAME = `${CACHE_PREFIX}20261205-rivoli-92412bd-937341608e5c`;
+const PREVIEW = new URL(self.registration.scope).pathname === '/work-tracker-collaudo/';
+const CACHE_PREFIX = 'work-tracker-personal-v15-';
+const CACHE_NAME = `${CACHE_PREFIX}personal-447ec767712e5754a28e0477809136cb-d4ce9f30bf15`;
 const APP_SHELL = [
+  './personal-profile.js?personal=personal-447ec767712e5754a28e0477809136cb-d4ce9f30bf15',
+  './personal_storage.js?personal=personal-447ec767712e5754a28e0477809136cb-d4ce9f30bf15',
+  './personal_loader.js?personal=personal-447ec767712e5754a28e0477809136cb-d4ce9f30bf15',
+  './shared_auth.js?personal=personal-447ec767712e5754a28e0477809136cb-d4ce9f30bf15',
+  './shared_backup.js?personal=personal-447ec767712e5754a28e0477809136cb-d4ce9f30bf15',
   './',
   './index.html',
   './manifest.json',
-  './flutter_bootstrap.js',
-  './main.dart.js',
+  './flutter_bootstrap.js?personal=personal-447ec767712e5754a28e0477809136cb-d4ce9f30bf15',
+  './main.dart.js?personal=personal-447ec767712e5754a28e0477809136cb-d4ce9f30bf15',
   './assets/AssetManifest.bin',
   './assets/AssetManifest.bin.json',
   './assets/FontManifest.json',
   './assets/fonts/MaterialIcons-Regular.otf',
-  './assets/fonts/fallback/Roboto-Regular.ttf',
+  './assets/fonts/Roboto-Regular.ttf',
+  './assets/fonts/Roboto-Medium.ttf',
+  './assets/fonts/Roboto-Bold.ttf',
   './assets/shaders/ink_sparkle.frag',
   './assets/shaders/stretch_effect.frag',
   './canvaskit/canvaskit.js',
@@ -62,13 +70,13 @@ self.addEventListener('fetch', (event) => {
           caches.open(CACHE_NAME).then((cache) => cache.put('./index.html', copy));
           return response;
         })
-        .catch(() => caches.match('./index.html'))
+        .catch(() => caches.open(CACHE_NAME).then(c=>c.match('./index.html')))
     );
     return;
   }
 
   event.respondWith(
-    caches.match(event.request).then((cached) => {
+    caches.open(CACHE_NAME).then(c=>c.match(event.request)).then((cached) => {
       if (cached) return cached;
       return fetch(event.request).then((response) => {
         if (response.ok) {

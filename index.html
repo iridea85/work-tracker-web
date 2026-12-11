@@ -53,7 +53,7 @@
 
     window.addEventListener('load', () => {
       if ('serviceWorker' in navigator) {
-        const workerUrl = new URL('work_tracker_sw.js', document.baseURI);
+        const workerUrl = new URL('work_tracker_sw.js?personal=personal-447ec767712e5754a28e0477809136cb-d4ce9f30bf15', document.baseURI);
         let refreshing = false;
         const hadController = !!navigator.serviceWorker.controller;
         navigator.serviceWorker.addEventListener('controllerchange', () => {
@@ -64,6 +64,11 @@
       }
     });
   </script>
-  <script src="flutter_bootstrap.js" async></script>
+  <script src="personal-profile.js?personal=personal-447ec767712e5754a28e0477809136cb-d4ce9f30bf15"></script>
+  <script src="native_runtime.js?personal=personal-447ec767712e5754a28e0477809136cb-d4ce9f30bf15"></script>
+  <script src="shared_auth.js?personal=personal-447ec767712e5754a28e0477809136cb-d4ce9f30bf15"></script>
+  <script src="shared_backup.js?personal=personal-447ec767712e5754a28e0477809136cb-d4ce9f30bf15"></script>
+  <script src="personal_storage.js?personal=personal-447ec767712e5754a28e0477809136cb-d4ce9f30bf15"></script>
+  <script src="personal_loader.js?personal=personal-447ec767712e5754a28e0477809136cb-d4ce9f30bf15"></script>
 </body>
 </html>
