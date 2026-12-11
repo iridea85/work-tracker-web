@@ -112361,7 +112361,7 @@ return null},
 $S:0}
 A.au2.prototype={
 $0(){A.bw(this.a,!1).c4(null)
-A.b1m(A.ik("worktracker-shared-open://widget"))},
+A.b1m(A.ik("worktracker-personal-open://widget"))},
 $S:0}
 A.au5.prototype={
 $1(a){var s,r=$.aUc()

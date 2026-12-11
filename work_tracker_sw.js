@@ -1,17 +1,17 @@
 const PREVIEW = new URL(self.registration.scope).pathname === '/work-tracker-collaudo/';
 const CACHE_PREFIX = 'work-tracker-personal-v15-';
-const CACHE_NAME = `${CACHE_PREFIX}personal-447ec767712e5754a28e0477809136cb-d4ce9f30bf15`;
+const CACHE_NAME = `${CACHE_PREFIX}personal-447ec767712e5754a28e0477809136cb-d4ce9f30bf15-personal-open-r1`;
 const APP_SHELL = [
-  './personal-profile.js?personal=personal-447ec767712e5754a28e0477809136cb-d4ce9f30bf15',
-  './personal_storage.js?personal=personal-447ec767712e5754a28e0477809136cb-d4ce9f30bf15',
-  './personal_loader.js?personal=personal-447ec767712e5754a28e0477809136cb-d4ce9f30bf15',
-  './shared_auth.js?personal=personal-447ec767712e5754a28e0477809136cb-d4ce9f30bf15',
-  './shared_backup.js?personal=personal-447ec767712e5754a28e0477809136cb-d4ce9f30bf15',
+  './personal-profile.js?personal=personal-447ec767712e5754a28e0477809136cb-d4ce9f30bf15-personal-open-r1',
+  './personal_storage.js?personal=personal-447ec767712e5754a28e0477809136cb-d4ce9f30bf15-personal-open-r1',
+  './personal_loader.js?personal=personal-447ec767712e5754a28e0477809136cb-d4ce9f30bf15-personal-open-r1',
+  './shared_auth.js?personal=personal-447ec767712e5754a28e0477809136cb-d4ce9f30bf15-personal-open-r1',
+  './shared_backup.js?personal=personal-447ec767712e5754a28e0477809136cb-d4ce9f30bf15-personal-open-r1',
   './',
   './index.html',
   './manifest.json',
-  './flutter_bootstrap.js?personal=personal-447ec767712e5754a28e0477809136cb-d4ce9f30bf15',
-  './main.dart.js?personal=personal-447ec767712e5754a28e0477809136cb-d4ce9f30bf15',
+  './flutter_bootstrap.js?personal=personal-447ec767712e5754a28e0477809136cb-d4ce9f30bf15-personal-open-r1',
+  './main.dart.js?personal=personal-447ec767712e5754a28e0477809136cb-d4ce9f30bf15-personal-open-r1',
   './assets/AssetManifest.bin',
   './assets/AssetManifest.bin.json',
   './assets/FontManifest.json',
